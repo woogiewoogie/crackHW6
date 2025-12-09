@@ -1,0 +1,44 @@
+
+======================================================================
+CONCRETE CRACK DETECTION - RESULTS SUMMARY
+======================================================================
+Execution Time: 2025-12-09 14:19:41
+
+HYPERPARAMETERS
+======================================================================
+   - Samples per class: existing dataset
+   - Total samples: existing datasetexisting dataset
+   - Train samples: 556
+   - Test samples: 139
+   - Epochs: 10
+   - Batch size: 16
+
+
+1. BASELINE MODEL (Brightness-based Classifier)
+======================================================================
+   - Accuracy:  0.6403 (64.03%)
+   - Precision: 0.5758
+   - Recall:    0.6333
+   - F1-Score:  0.6032
+
+2. AI MODEL (MobileNetV2 Transfer Learning)
+======================================================================
+   - Accuracy:  1.0000 (100.00%)
+   - Precision: 1.0000
+   - Recall:    1.0000
+   - F1-Score:  1.0000
+
+3. IMPROVEMENT (AI Model vs Baseline)
+======================================================================
+   - Accuracy:  +35.97%
+   - Precision: +42.42%
+   - Recall:    +36.67%
+   - F1-Score:  +39.68%
+
+4. CONCLUSION
+======================================================================
+The AI model achieved an accuracy of 100.00%
+compared to the baseline accuracy of 64.03%.
+Overall improvement: 35.97%p
+
+======================================================================

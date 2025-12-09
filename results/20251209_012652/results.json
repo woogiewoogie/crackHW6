@@ -1,0 +1,27 @@
+{
+  "timestamp": "2025년 12월 09일 01시 26분 52초",
+  "baseline": {
+    "model": "Brightness-based Classifier",
+    "metrics": {
+      "accuracy": 0.7,
+      "precision": 0.7222222222222222,
+      "recall": 0.65,
+      "f1_score": 0.6842105263157895
+    }
+  },
+  "ai_model": {
+    "model": "MobileNetV2 Transfer Learning",
+    "metrics": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0
+    }
+  },
+  "improvement": {
+    "accuracy": "30.00%",
+    "precision": "27.78%",
+    "recall": "35.00%",
+    "f1_score": "31.58%"
+  }
+}
